@@ -1,3 +1,5 @@
+> Known Issue: `Sign in with Google temporarily disabled for this app. This app has not been verified yet by Google in order to use Google Sign In.` A patch is undergoing a review by the Google Chrome Extension Store and will hopefully be resolved in a few business days.
+
 ### Welcome to the UMD GCal Schedule Importer support page!
 Here are some guidelines to help you troubleshoot any errors you may be experiencing. If these do not work, please contact tchen112@terpmail.umd.edu or open an issue on the issues tab.
 
